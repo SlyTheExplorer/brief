@@ -1,6 +1,6 @@
 {
   "name": "brief-cc",
-  "version": "1.36.0",
+  "version": "0.1.0",
   "description": "Meta-prompting framework for business and product strategy planning across Claude Code, OpenCode, Gemini, and Codex. Hard fork of GSD — DEFINE, DISCOVER, DESIGN, DELIVER before engineering's PRD work begins.",
   "bin": {
     "brief-cc": "bin/install.js"
@@ -27,15 +27,15 @@
     "codex",
     "codex-cli"
   ],
-  "author": "TÂCHES",
+  "author": "SlyTheExplorer",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/brief-build/brief.git"
+    "url": "git+https://github.com/SlyTheExplorer/brief.git"
   },
-  "homepage": "https://github.com/brief-build/brief",
+  "homepage": "https://github.com/SlyTheExplorer/brief",
   "bugs": {
-    "url": "https://github.com/brief-build/brief/issues"
+    "url": "https://github.com/SlyTheExplorer/brief/issues"
   },
   "engines": {
     "node": ">=22.0.0"

@@ -5,7 +5,7 @@ Use this procedure when `npx brief-cc@latest` is unavailable — e.g. during a p
 ## Prerequisites
 
 - Node.js installed
-- This repo cloned locally (`git clone https://github.com/brief-build/brief`)
+- This repo cloned locally (`git clone https://github.com/SlyTheExplorer/brief`)
 
 ## Steps
 

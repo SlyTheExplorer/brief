@@ -8,11 +8,11 @@
 
 [![npm version](https://img.shields.io/npm/v/brief-cc?style=for-the-badge&logo=npm&logoColor=white&color=CB3837)](https://www.npmjs.com/package/brief-cc)
 [![npm downloads](https://img.shields.io/npm/dm/brief-cc?style=for-the-badge&logo=npm&logoColor=white&color=CB3837)](https://www.npmjs.com/package/brief-cc)
-[![Tests](https://img.shields.io/github/actions/workflow/status/brief-build/brief/test.yml?branch=main&style=for-the-badge&logo=github&label=Tests)](https://github.com/brief-build/brief/actions/workflows/test.yml)
+[![Tests](https://img.shields.io/github/actions/workflow/status/SlyTheExplorer/brief/test.yml?branch=main&style=for-the-badge&logo=github&label=Tests)](https://github.com/SlyTheExplorer/brief/actions/workflows/test.yml)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mYgfVNfA2r)
 [![X (Twitter)](https://img.shields.io/badge/X-@gsd__foundation-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/gsd_foundation)
 [![$BRIEF Token](https://img.shields.io/badge/$BRIEF-Dexscreener-1C1C1C?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgZmlsbD0iIzAwRkYwMCIvPjwvc3ZnPg==&logoColor=00FF00)](https://dexscreener.com/solana/dwudwjvan7bzkw9zwlbyv6kspdlvhwzrqy6ebk8xzxkv)
-[![GitHub stars](https://img.shields.io/github/stars/brief-build/brief?style=for-the-badge&logo=github&color=181717)](https://github.com/brief-build/brief)
+[![GitHub stars](https://img.shields.io/github/stars/SlyTheExplorer/brief?style=for-the-badge&logo=github&color=181717)](https://github.com/SlyTheExplorer/brief)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
 <br>
@@ -139,7 +139,7 @@ npx brief-cc --all --global      # 安装到所有目录
 克隆仓库并本地运行安装程序：
 
 ```bash
-git clone https://github.com/brief-build/brief.git
+git clone https://github.com/SlyTheExplorer/brief.git
 cd brief
 node bin/install.js --claude --local
 ```

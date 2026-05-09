@@ -22,7 +22,7 @@ npx brief-cc@latest
 
 <br>
 
-**Phase 1 status:** Fork hygiene complete. Dev-specific surfaces removed, identifiers renamed, multi-runtime detection preserved, zero runtime dependencies verified. Domain commands (`/brief-define`, `/brief-discover`, `/brief-design`, `/brief-deliver`) land in Phases 3–8.
+**v1.0 status:** Shipped 2026-05-02. All 9 phases complete (67/66 plans, 100%). Twelve user-facing commands ready: `/brief-init`, `/brief-define`, `/brief-discover`, `/brief-design`, `/brief-add-workstream`, `/brief-deliver`, `/brief-export`, `/brief-status`, `/brief-help`, `/brief-progress`, `/brief-undo`, `/brief-pause-work`. Multi-runtime (Claude Code / Codex / Gemini / OpenCode), zero runtime dependencies verified.
 
 [Core Value](#core-value) · [Four Phases](#four-phases) · [Status and Roadmap](#status-and-roadmap) · [Commands](#commands)
 
@@ -175,7 +175,7 @@ Use `--sdk` to also install the BRIEF SDK CLI (`gsd-sdk`) for headless autonomou
 Clone the repository, build hooks, and run the installer locally:
 
 ```bash
-git clone https://github.com/brief-build/brief.git
+git clone https://github.com/SlyTheExplorer/brief.git
 cd brief
 npm run build:hooks
 node bin/install.js --claude --local

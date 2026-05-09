@@ -20,12 +20,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/brief-build/brief.git",
+    "url": "git+https://github.com/SlyTheExplorer/brief.git",
     "directory": "sdk"
   },
-  "homepage": "https://github.com/brief-build/brief/tree/main/sdk",
+  "homepage": "https://github.com/SlyTheExplorer/brief/tree/main/sdk",
   "bugs": {
-    "url": "https://github.com/brief-build/brief/issues"
+    "url": "https://github.com/SlyTheExplorer/brief/issues"
   },
   "author": "TÂCHES",
   "license": "MIT",
